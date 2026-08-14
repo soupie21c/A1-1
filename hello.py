@@ -1,1 +1,2 @@
-print("Hello, Python and Git!")
+name = input("당신의 이름은 무엇인가요? ")
+print(f"안녕하세요, {name}님! 파이썬의 세계에 오신 것을 환영합니다.")
