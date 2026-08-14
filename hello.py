@@ -1,1 +1,1 @@
-print('Git is amazing!')
+print("Hello, Python and Git!")
